@@ -2,7 +2,7 @@
 
 Pruebas de una API de reservas de principio a fin: plan, casos de prueba, ejecución con Postman, informes de errores y comprobación de datos con SQL.
 
-**Autor:** Mauro Nieto, QA tester manual con más de 3 años de experiencia, ISTQB® Foundation Level. Valladolid, España.
+**Autor:** Mauro Alexander Nieto, QA tester manual con más de 3 años de experiencia, ISTQB® Foundation Level. Valladolid, España.
 
 **Estado:** plan, casos y consultas SQL preparados. La ejecución en Postman está pendiente; los resultados se añadirán en los casos de prueba.
 
@@ -24,3 +24,7 @@ Un caso en rojo significa que la API no hizo lo esperado: se revisa a mano y, si
 
 ## Sobre este proyecto
 Es un proyecto de práctica sobre una API pública, no un trabajo para un cliente. Los datos son inventados. He usado IA como apoyo para preparar el material.
+
+## Autor
+**Mauro Alexander Nieto**  
+QA manual | ISTQB® Foundation Level | [github.com/alexnietm](https://github.com/alexnietm)

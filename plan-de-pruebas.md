@@ -1,5 +1,7 @@
 # Plan de pruebas
 
+**Autor:** Mauro Alexander Nieto
+
 **Aplicación:** [Restful-Booker](https://restful-booker.herokuapp.com), API pública de reservas creada para practicar pruebas.
 
 ## Objetivo

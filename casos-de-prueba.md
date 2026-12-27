@@ -1,5 +1,7 @@
 # Casos de prueba
 
+**Autor:** Mauro Alexander Nieto
+
 Estado: **Pendiente**, **Pasa** o **Falla**. Cada fallo enlaza con su informe.
 
 | ID | Prioridad | Caso | Pasos | Resultado esperado | Estado |
