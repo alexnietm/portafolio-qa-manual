@@ -1,5 +1,6 @@
 # BUG-00: qué falla y dónde, en una línea
 
+- **Autor del informe:** Mauro Alexander Nieto
 - **Caso:** API-00
 - **Fecha y entorno:**
 - **Gravedad:** Alta, Media o Baja, y por qué
