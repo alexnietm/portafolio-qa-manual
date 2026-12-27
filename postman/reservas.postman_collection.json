@@ -2,7 +2,7 @@
   "info": {
     "name": "Reservas - pruebas de API",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
-    "description": "11 pruebas sobre Restful-Booker, una API pública de práctica. Ejecutar en orden."
+    "description": "Autor: Mauro Alexander Nieto. 11 pruebas sobre Restful-Booker, una API pública de práctica. Ejecutar en orden."
   },
   "item": [
     {
