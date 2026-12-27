@@ -1,3 +1,4 @@
+-- Autor: Mauro Alexander Nieto
 -- Cada consulta busca datos incorrectos. Si no devuelve filas, la comprobación pasa.
 
 -- SQL-01 Correos repetidos

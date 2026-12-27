@@ -1,3 +1,4 @@
+-- Autor: Mauro Alexander Nieto
 -- Datos inventados para practicar. Incluyen errores puestos a propósito.
 CREATE TABLE clientes (id INTEGER PRIMARY KEY, nombre VARCHAR(60), email VARCHAR(80));
 CREATE TABLE reservas (id INTEGER PRIMARY KEY, cliente_id INTEGER, entrada DATE, salida DATE, noches INTEGER, precio_noche DECIMAL(8,2), total DECIMAL(8,2), estado VARCHAR(20));
